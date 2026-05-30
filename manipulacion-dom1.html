@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manipulación del DOM y Local Storage</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 30px; }
+        .input-contenedor { margin-bottom: 20px; }
+        li { margin-bottom: 8px; }
+        button { margin-left: 10px; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <h1>Mis Notas</h1>
+    <p>Escribe una nota en el cuadro de texto y haz clic en "Agregar" para guardarla en la lista.</p>
+
+    <div class="input-contenedor">
+        <input type="text" id="notaInput" placeholder="Escribe una nota aquí...">
+        <button id="btnAgregar">Agregar</button>
+    </div>
+
+    <ul id="listaNotas"></ul>
+
+    <script src="dom.js"></script>
+</body>
+</html>
