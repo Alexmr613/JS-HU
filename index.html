@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administrador de Tareas - DOM, LocalStorage y API</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 40px; background-color: #f9f9f9; color: #333; }
+        .container { max-width: 600px; margin: 0 auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        h1 { text-align: center; color: #2c3e50; }
+        .form-group { margin-bottom: 15px; display: flex; gap: 10px; }
+        input[type="text"] { flex: 1; padding: 10px; border: 1px solid #ccc; border-radius: 4px; font-size: 16px; }
+        button { padding: 10px 15px; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; }
+        .btn-add { background-color: #2ecc71; color: white; }
+        .btn-sync { background-color: #3498db; color: white; width: 100%; margin-bottom: 20px; }
+        .btn-delete { background-color: #e74c3c; color: white; margin-left: 10px; padding: 5px 10px; font-size: 12px; }
+        .btn-toggle { background-color: #f1c40f; color: white; margin-left: auto; padding: 5px 10px; font-size: 12px; }
+        ul { list-style-type: none; padding: 0; }
+        li { background: #f4f6f7; padding: 12px; margin-bottom: 8px; border-radius: 4px; display: flex; align-items: center; border-left: 5px solid #bdc3c7; }
+        li.completed { border-left-color: #2ecc71; text-decoration: line-through; color: #7f8c8d; }
+        .msg { padding: 10px; margin-bottom: 15px; border-radius: 4px; display: none; font-weight: bold; text-align: center; }
+        .msg-error { background-color: #fadbd8; color: #78281f; display: block; }
+        .msg-success { background-color: #d4efdf; color: #145a32; display: block; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Mis Tareas Pendientes</h1>
+
+        <button id="btnSincronizar" class="btn-sync">🔄 Sincronizar / Cargar desde API</button>
+
+        <div id="mensajeFeedback" class="msg"></div>
+
+        <div class="form-group">
+            <input type="text" id="tareaInput" placeholder="Escribe el nombre de la tarea...">
+            <button id="btnAgregar" class="btn-add">Agregar</button>
+        </div>
+
+        <ul id="listaTareas"></ul>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
